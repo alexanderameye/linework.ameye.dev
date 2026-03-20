@@ -54,7 +54,7 @@ Any channel of the vertex colors can be used to render to the section map, but t
 
 Another method is to use a *Section Texture* which is then sampled when rendering to the section map. This gives very fine control over edges (independent of geometry, unlike vertex colors), but the downside is that you have to set up UVs to sample the section texture.
 
-The section texture itself can just be a *4x4 palette in tints of red*. The bottom left has a value of 0 (corresponds to a mask) while the top left has a value of 1 (corresponds to a fill). 
+The section texture itself can just be a *4x4 palette in tints of red*. The bottom left has a value of 0 (corresponds to a mask) while the top right has a value of 1 (corresponds to a fill). 
 
 A secondary UV set can be used and set up that will be used to sample the section texture. In your 3D modelling software, you can UV map your mesh so that surfaces that should have an edge between, have a different color in the corresponding section texture palette.
 
@@ -109,6 +109,3 @@ There are several people and games that have used the concept of a section map i
 - [Harry Heath](https://x.com/harryh___h/status/1328017722655920129)
 - [Rollerdrome](https://www.youtube.com/watch?v=G1NY0LKDqJo)
 - [George Batchelor](https://x.com/georgebatch/status/1040996814202318848)
-
-
-
