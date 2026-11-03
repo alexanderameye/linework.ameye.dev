@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Outlines/Edge Detection.md",
+                "file": "Features/Custom Outline Materials.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Edge Detection"
+              "title": "Custom Outline Materials"
             }
           }
         ]
@@ -155,6 +155,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -165,6 +166,11 @@
   },
   "active": "5778efb3e626f531",
   "lastOpenFiles": [
+    "Pasted image 20260113114329.png",
+    "Support/Changelog.md",
+    "Compatibility.md",
+    "About.md",
+    "Outlines/Edge Detection.md",
     "img/image 1.png",
     "Features/GPU Instancing.md",
     "img/image-4.png",
@@ -180,9 +186,7 @@
     "Features/Custom Outline Materials.md",
     "Known Limitations/Graphics.RenderMeshIndirect.md",
     "img/Pasted image 20250217160309.png",
-    "Outlines/Edge Detection.md",
     "Installation Guide.md",
-    "Support/Changelog.md",
     "How do I/Use the section map.md",
     "Features/Particles and Transparent Objects.md",
     "How do I/Use non-HDR colors.md",
@@ -199,8 +203,6 @@
     "How do I",
     "Features/Normals Smoothing.md",
     "Features/Outline Layers.md",
-    "Features/Occlusion States.md",
-    "Known Limitations/Overlapping Outlines.md",
     "docs.json",
     "img/LazyEti - 1833605563986452845.mp4",
     "Outlines",

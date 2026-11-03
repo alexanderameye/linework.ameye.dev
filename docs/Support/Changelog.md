@@ -2,13 +2,73 @@
 permalink: changelog/
 ---
 
-> ℹ️ **Latest Version:** v1.5.1
+> ℹ️ **Latest Version:** v2.0.0
 
 ## Roadmap
 
-The roadmap can be found in the [Discord Community](https://discord.com/invite/cFfQGzQdPn) under the *feature-requests* channel. If you have any feature requests or ideas, feel free to add them there.
+The roadmap can be found in the [Discord Community](https://discord.com/invite/cFfQGzQdPn) under the _feature-requests_ channel. If you have any feature requests or ideas, feel free to add them there.
 
 ## Changelog
+
+## [2.0.0] - 2026-11-03
+
+### Added
+
+- Edge Detection: Added 'weaken by distance' option for edge distortion
+
+### Changed
+
+- Improved section map object ID hash function to reduce ID collisions
+
+### Removed
+
+- Removed support for Unity 2022
+
+### Fixed
+
+- Edge Detection: Fixed section map shader instancing which resulted in the section map not working when using GPU Resident Drawer Instanced Drawing
+- Wide Outline: Fixed issue with 'Scale With Resolution' option
+- Wide Outline: Fixed texture formats not being supported on WebGPU
+
+## [1.5.6] - 2026-04-21
+
+### Added
+
+- Edge Detection: Exposed setting to control circular kernel sample count
+
+### Fixed
+
+- Unity 6.4: Fixed obsolete code
+
+## [1.5.5] - 2026-03-21
+
+### Fixed
+
+- Edge Detection: Fix depth-based edge detection for orthographic cameras
+- Unity 6.4: Fixed console errors
+
+## [1.5.4] - 2026-02-17
+
+### Fixed
+
+- Surface Fill: Fixed surface fill not showing on WebGL builds
+- Wide Outline: Fixed issue with custom wide outline shaders showing up in the corner of the screen
+
+## [1.5.3] - 2025-12-09
+
+### Added
+
+- Edge Detection: Added option to fade edge thickness by distance
+
+### Fixed
+
+- Surface Fill: Fixed glow pattern not showing the chosen color
+
+## [1.5.2] - 2025-12-02
+
+### Fixed
+
+- Edge Detection: Fixed issue with edge break-up not showing up in several cases
 
 ## [1.5.1] - 2025-11-27
 
