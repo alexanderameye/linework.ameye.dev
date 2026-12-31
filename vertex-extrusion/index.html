@@ -475,9 +475,9 @@
             <a href="/fast-outline">fast outline</a>
         </li></ul>
                     <h2 id="how-does-fast-outline-work%3F" tabindex="-1"><a class="anchor-link" href="#how-does-fast-outline-work%3F" target="_blank" rel="noopener noreferrer">
-              <span class="screen-reader-only">Jump to heading</span>
-              <span aria-hidden="true" class="anchor-symbol">#</span>
-            </a> How does fast outline work?</h2>
+  <span class="screen-reader-only">Jump to heading</span>
+  <span aria-hidden="true" class="anchor-symbol">#</span>
+</a> How does fast outline work?</h2>
 <p>Fast outline works by taking an object and rendering an extruded version of that object behind the original one.</p>
 <p>They key of fast outline is: <em>in what direction to we extrude each vertex</em>?</p>
 <p>Linework provides a few different options to control this direction.</p>
@@ -493,9 +493,9 @@
 <li><strong>Smoothed Normals:</strong> Move each vertex along the direction extracted from the UV8 channel in object space.</li>
 </ol>
 <h2 id="smoothed-normals" tabindex="-1"><a class="anchor-link" href="#smoothed-normals" target="_blank" rel="noopener noreferrer">
-              <span class="screen-reader-only">Jump to heading</span>
-              <span aria-hidden="true" class="anchor-symbol">#</span>
-            </a> Smoothed normals</h2>
+  <span class="screen-reader-only">Jump to heading</span>
+  <span aria-hidden="true" class="anchor-symbol">#</span>
+</a> Smoothed normals</h2>
 <h3>How does it work?</h3>
 <p>The last method listed above is <strong>Smoothed Normals</strong>. This method moves each vertex along a <strong>baked direction</strong>.</p>
 <p>Imagine you have an object with sharp edges like a cube. If you were to extrude each vertex along the normal vector, you would get gaps at the edges since at the exact sharp transition, vertices would go in very different directions.</p>
@@ -504,8 +504,8 @@
 <p>To calculate the smoothed normals for an object and store them so that fast outline can use them, simply right-click on a mesh in your object folder, and enable <em>Calculate Smoothed Normals</em> toggle. To disable it, you can simply uncheck the toggle.</p>
 <p>Using this option should give a smoother outline, even for objects with sharp edges.</p>
 <div class="images-row">
-<picture><source type="image/webp" srcset="/assets/img/pOCt-g5t_7-400.webp 400w, /assets/img/pOCt-g5t_7-714.webp 714w" sizes="(max-width: 800px) 100vw, 800px"><img alt="Pasted image 20241218164823" loading="lazy" decoding="async" src="/assets/img/pOCt-g5t_7-400.jpeg" width="714" height="690" srcset="/assets/img/pOCt-g5t_7-400.jpeg 400w, /assets/img/pOCt-g5t_7-714.jpeg 714w" sizes="(max-width: 800px) 100vw, 800px"></picture>
-<picture><source type="image/webp" srcset="/assets/img/wg1frTf7sR-400.webp 400w, /assets/img/wg1frTf7sR-704.webp 704w" sizes="(max-width: 800px) 100vw, 800px"><img alt="Pasted image 20241218164936" loading="lazy" decoding="async" src="/assets/img/wg1frTf7sR-400.jpeg" width="704" height="554" srcset="/assets/img/wg1frTf7sR-400.jpeg 400w, /assets/img/wg1frTf7sR-704.jpeg 704w" sizes="(max-width: 800px) 100vw, 800px"></picture>
+<picture><source type="image/webp" srcset="/assets/img/pOCt-g5t_7-400.webp 400w, /assets/img/pOCt-g5t_7-714.webp 714w" sizes="(max-width: 800px) 100vw, 800px"><img src="/assets/img/pOCt-g5t_7-400.jpeg" alt="Pasted image 20241218164823" loading="lazy" decoding="async" width="714" height="690" srcset="/assets/img/pOCt-g5t_7-400.jpeg 400w, /assets/img/pOCt-g5t_7-714.jpeg 714w" sizes="(max-width: 800px) 100vw, 800px"></picture>
+<picture><source type="image/webp" srcset="/assets/img/wg1frTf7sR-400.webp 400w, /assets/img/wg1frTf7sR-704.webp 704w" sizes="(max-width: 800px) 100vw, 800px"><img src="/assets/img/wg1frTf7sR-400.jpeg" alt="Pasted image 20241218164936" loading="lazy" decoding="async" width="704" height="554" srcset="/assets/img/wg1frTf7sR-400.jpeg 400w, /assets/img/wg1frTf7sR-704.jpeg 704w" sizes="(max-width: 800px) 100vw, 800px"></picture>
 </div>
 <h3>Where are the smoothed normals stored?</h3>
 <p>Smoothed normals in Linework are implemented using an <a href="https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AssetPostprocessor.html" target="_blank" rel="noopener noreferrer">AssetPostprocessor</a>. By right-clicking on a mesh and choosing to enable/disable <em>Calculate Smoothed Normals</em>, an asset label gets set/removed respectively for that mesh. An asset post processor then calculates the smoothed normals, if that label is present. The smoothed normals themselves, are stored in the <em>UV8 channel</em> of the mesh.</p>

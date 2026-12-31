@@ -17,8 +17,8 @@ Check if Linework will work in your project.
 
 | Unity Version  | Status           |
 | -------------- | ---------------- |
-| 7.0            | ❔ not tested    |
-| 6.7            | ❔ not tested    |
+| 7.0            | ✅ supported     |
+| 6.7            | ✅ supported     |
 | 6.6            | ✅ supported     |
 | 6.5            | ✅ supported     |
 | 6.4            | ✅ supported     |
